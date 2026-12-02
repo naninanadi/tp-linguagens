@@ -1,5 +1,5 @@
 #!/bin/bash
-gcc -std=c89 -pedantic-errors -Wall -Wextra $1.c -o bin/$1
+gcc -std=c89 -pedantic-errors -Wall -Wextra $1 -o bin/$1
 if [ $? -ne 0 ]; then
     exit $?
 fi
