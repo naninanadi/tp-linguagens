@@ -27,7 +27,7 @@ O programa soma 0, 1 e 2 e tenta guardar o dobro do total, mas digita `totl` em 
 ```
 gcc -std=c89 -pedantic -Wall erro.c -o erro
 ./erro
-python3 erroe.py
+python3 erro.py
 ```
 
 Saída observada (GCC 13.3.0 e Python 3.12.3):
