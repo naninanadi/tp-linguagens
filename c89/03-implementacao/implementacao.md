@@ -1,4 +1,4 @@
-# Implementação: C89
+# Implementação
 
 ## Exemplo
 

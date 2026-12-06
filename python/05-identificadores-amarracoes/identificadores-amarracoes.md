@@ -1,4 +1,4 @@
-# Identificadores e amarrações — Python
+# Identificadores e amarrações 
 
 ## Identificadores
 

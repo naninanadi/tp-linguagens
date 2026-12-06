@@ -1,5 +1,3 @@
-
-
 # Abstração
 
 ## Exemplo

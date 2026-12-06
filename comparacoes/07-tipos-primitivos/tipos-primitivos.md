@@ -50,4 +50,4 @@ Observação: em inteiros **com sinal**, o estouro no C é comportamento indefin
 
 ## Referências
 
-- Referências de cada linguagem nos documentos `tipos.md` de `c89` e `python`.
+- Referências de cada linguagem nos documentos `tipos-primitivos.md` de [`c89/07-tipos-primitivos/`](../../c89/07-tipos-primitivos/tipos-primitivos.md) e de [`python/07-tipos-primitivos/`](../../python/07-tipos-primitivos/tipos-primitivos.md).

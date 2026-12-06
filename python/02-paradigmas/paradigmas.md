@@ -1,4 +1,4 @@
-# Paradigmas: Python
+# Paradigmas
 
 ## Exemplo
 

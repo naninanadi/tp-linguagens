@@ -2,7 +2,7 @@
 
 ## Comparação
 
-Foram comparadas quatro propriedades com os mesmos experimentos nas duas linguagens (`bash executar.sh`; GCC 13.3.0 com `-std=c89` e CPython 3.12.3, em Linux x86-64). Os detalhes de cada linguagem estão nos arquivos `propriedades-c89.md` e `propriedades-python.md`.
+Foram comparadas quatro propriedades com os mesmos experimentos nas duas linguagens (`bash executar.sh`; GCC 13.3.0 com `-std=c89` e CPython 3.12.3, em Linux x86-64). 
 
 | Propriedade | C89 | Python |
 |---|---|---|

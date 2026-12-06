@@ -1,4 +1,4 @@
-# Paradigmas: C89
+# Paradigmas
 
 ## Exemplo
 

@@ -9,7 +9,7 @@ O exemplo compara o que cada implementação produz e o que o programa precisa p
 Ele registra as versões, compila o `ola.c` com `gcc -std=c89 -pedantic -Wall`, gera o `.pyc` do `ola.py`, mostra o tipo e o tamanho de cada artefato, lista as dependências de execução (`ldd` no executável) e mede o tempo de 200 execuções de cada programa.
 
 
-Os tamanhos e os tempos dependem do ambiente, mas a diferença de natureza se mantém. O executável do C89 é código de máquina para uma arquitetura e um sistema específicos e não precisa de máquina virtual, apenas da biblioteca C. O programa em Python é texto portável, mas só roda onde há um interpretador compatível, e o `.pyc` é bytecode da máquina virtual, e não código de máquina. O tempo por execução, cerca de 0m0.197s no C89 e  0m4.834s na Python, reflete o custo de iniciar o interpretador antes de executar a primeira linha do programa.
+Os tamanhos e os tempos dependem do ambiente, mas a diferença de natureza se mantém. O executável do C89 é código de máquina para uma arquitetura e um sistema específicos e não precisa de máquina virtual, apenas da biblioteca C. O programa em Python é texto portável, mas só roda onde há um interpretador compatível, e o `.pyc` é bytecode da máquina virtual, e não código de máquina. No `time` do script, as 200 execuções levaram cerca de 0,197 s no C89 e 4,834 s na Python, ou seja, aproximadamente 1 ms e 24 ms por execução. Como o programa apenas imprime uma mensagem, essa diferença reflete sobretudo o custo de iniciar o interpretador antes de executar a primeira linha do programa.
 
 ## Comparação
 
