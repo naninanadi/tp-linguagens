@@ -6,7 +6,7 @@ Este repositório investiga a questão orientadora do trabalho:
 
 > Como diferentes decisões de projeto, tomadas em contextos históricos distintos, influenciam as características, os mecanismos e os *trade-offs* de uma linguagem de programação?
 
-Para isso, comparamos uma linguagem histórica (**C89**) e uma linguagem contemporânea (**Python**) em 29 tópicos, sempre com exemplos de código escritos e testados pelo grupo.
+Para isso, comparamos uma linguagem histórica (**C89**) e uma linguagem contemporânea (**Python**) em 29 tópicos, sempre com exemplos de código revisados e testados pelo grupo.
 
 ## Sumário
 
@@ -300,4 +300,113 @@ A ideia que atravessa a lista é **mover a verificação para a compilação**: 
 
 ## 9. Referências
 
+Esta lista reúne, sem repetições, as fontes citadas nos documentos de cada tópico (`c89/`, `python/` e `comparacoes/`) e em [`docs/referencias.md`](docs/referencias.md). Cada tópico mantém no próprio `.md` as referências específicas que embasam o seu texto.
+
+### 9.1 Padrão e documentos normativos do C
+
+- ISO/IEC 9899:1990. *Programming Languages — C*. Equivale ao padrão ANSI X3.159-1989 (C89/C90).
+- ANSI X3.159-1989 / ISO/IEC 9899:1990 — *C89 Draft*. Draft público, que não é a publicação oficial do padrão, usado como referência técnica. Disponível em: [https://port70.net/~nsz/c/c89/c89-draft.txt](https://port70.net/~nsz/c/c89/c89-draft.txt)
+- ANSI X3J11. *Rationale for American National Standard for Information Systems: Programming Language: C*. Cópia em HTML, Lysator. Disponível em: [https://www.lysator.liu.se/c/rat/title.html](https://www.lysator.liu.se/c/rat/title.html). As seções consultadas em cada tópico estão indicadas nos respectivos documentos.
+- ISO/IEC JTC1/SC22/WG14. *Defect Report #069*. Disponível em: [https://open-std.org/jtc1/sc22/wg14/docs/rr/dr_069.html](https://open-std.org/jtc1/sc22/wg14/docs/rr/dr_069.html)
+- RITCHIE, Dennis M. The development of the C language. In: HISTORY OF PROGRAMMING LANGUAGES CONFERENCE (HOPL-II), 1993. [URL a confirmar]
+
+### 9.2 Documentação do GCC e do projeto GNU
+
+- FREE SOFTWARE FOUNDATION. *Language Standards Supported by GCC*. In: Using the GNU Compiler Collection (GCC). Disponível em: [https://gcc.gnu.org/onlinedocs/gcc/Standards.html](https://gcc.gnu.org/onlinedocs/gcc/Standards.html#C-Language)
+- FREE SOFTWARE FOUNDATION. *Options Controlling the Kind of Output*. In: Using the GNU Compiler Collection (GCC). Disponível em: [https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html)
+- FREE SOFTWARE FOUNDATION. *Invoking GCC*. In: Using the GNU Compiler Collection (GCC). Disponível em: [https://gcc.gnu.org/onlinedocs/gcc/Invoking-GCC.html](https://gcc.gnu.org/onlinedocs/gcc/Invoking-GCC.html)
+- FREE SOFTWARE FOUNDATION. *Options to Request or Suppress Warnings*. In: Using the GNU Compiler Collection (GCC). Disponível em: [https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html](https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html)
+- FREE SOFTWARE FOUNDATION. *Integers*. In: Using the GNU Compiler Collection (GCC), Implementation-defined behavior. Disponível em: [https://gcc.gnu.org/onlinedocs/gcc/Integers-implementation.html](https://gcc.gnu.org/onlinedocs/gcc/Integers-implementation.html) [conferir]
+- FREE SOFTWARE FOUNDATION. *The C Preprocessor*. Disponível em: [https://gcc.gnu.org/onlinedocs/cpp/](https://gcc.gnu.org/onlinedocs/cpp/)
+- GNU PROJECT. *GNU C Reference Manual*, incluindo as seções *Pointers to Functions* e *Void Pointers*. Disponível em: [https://www.gnu.org/software/c-intro-and-ref/manual/](https://www.gnu.org/software/c-intro-and-ref/manual/)
+- GNU PROJECT. *Error Reporting*. In: The GNU C Library Manual. Disponível em: [https://www.gnu.org/software/libc/manual/html_node/Checking-for-Errors.html](https://www.gnu.org/software/libc/manual/html_node/Checking-for-Errors.html)
+
+### 9.3 Documentação oficial do Python
+
+Todas as páginas são de PYTHON SOFTWARE FOUNDATION, *Python 3 documentation*, em [https://docs.python.org/3/](https://docs.python.org/3/).
+
+**The Python Language Reference**
+
+- *Introduction* (Alternate Implementations): [https://docs.python.org/3/reference/introduction.html](https://docs.python.org/3/reference/introduction.html)
+- *Lexical analysis* (Identifiers and keywords): [https://docs.python.org/3/reference/lexical_analysis.html](https://docs.python.org/3/reference/lexical_analysis.html)
+- *Execution model* (Naming and binding): [https://docs.python.org/3/reference/executionmodel.html](https://docs.python.org/3/reference/executionmodel.html)
+- *Data model* e *Special method names*: [https://docs.python.org/3/reference/datamodel.html](https://docs.python.org/3/reference/datamodel.html)
+- *Expressions* e *Assignment expressions*: [https://docs.python.org/3/reference/expressions.html](https://docs.python.org/3/reference/expressions.html)
+- *Simple statements* (incluindo `return`): [https://docs.python.org/3/reference/simple_stmts.html](https://docs.python.org/3/reference/simple_stmts.html)
+- *Compound statements* (incluindo definição de funções e `with`): [https://docs.python.org/3/reference/compound_stmts.html](https://docs.python.org/3/reference/compound_stmts.html)
+- *The import system*: [https://docs.python.org/3/reference/import.html](https://docs.python.org/3/reference/import.html)
+
+**The Python Tutorial**
+
+- *Defining Functions* e *More on Defining Functions*: [https://docs.python.org/3/tutorial/controlflow.html](https://docs.python.org/3/tutorial/controlflow.html)
+- *Data Structures*: [https://docs.python.org/3/tutorial/datastructures.html](https://docs.python.org/3/tutorial/datastructures.html) [conferir]
+- *Classes* (incluindo *Inheritance* e *Private Variables*): [https://docs.python.org/3/tutorial/classes.html](https://docs.python.org/3/tutorial/classes.html)
+- *Modules*: [https://docs.python.org/3/tutorial/modules.html](https://docs.python.org/3/tutorial/modules.html)
+- *Errors and Exceptions*: [https://docs.python.org/3/tutorial/errors.html](https://docs.python.org/3/tutorial/errors.html)
+
+**The Python Standard Library**
+
+- *Built-in Types* (tipos numéricos, sequências, mapeamentos, `str`): [https://docs.python.org/3/library/stdtypes.html](https://docs.python.org/3/library/stdtypes.html)
+- *Built-in Exceptions*: [https://docs.python.org/3/library/exceptions.html](https://docs.python.org/3/library/exceptions.html)
+- *sys* (`getrecursionlimit`, `int_info`): [https://docs.python.org/3/library/sys.html](https://docs.python.org/3/library/sys.html)
+- *gc* — Garbage Collector interface: [https://docs.python.org/3/library/gc.html](https://docs.python.org/3/library/gc.html)
+- *dis* — Disassembler for Python bytecode: [https://docs.python.org/3/library/dis.html](https://docs.python.org/3/library/dis.html)
+- *py_compile* e *compileall*: [https://docs.python.org/3/library/py_compile.html](https://docs.python.org/3/library/py_compile.html) e [https://docs.python.org/3/library/compileall.html](https://docs.python.org/3/library/compileall.html)
+- *typing* (`Generic`, `TypeVar`, `overload`): [https://docs.python.org/3/library/typing.html](https://docs.python.org/3/library/typing.html)
+- *functools.singledispatch*: [https://docs.python.org/3/library/functools.html#functools.singledispatch](https://docs.python.org/3/library/functools.html#functools.singledispatch)
+
+**Outros documentos da Python Software Foundation**
+
+- PYTHON SOFTWARE FOUNDATION. *History and License*. In: Python 3.15.2 documentation. Disponível em: [https://docs.python.org/3.15/license.html](https://docs.python.org/3.15/license.html)
+- PYTHON SOFTWARE FOUNDATION. *General Python FAQ*. In: Python 3.15.2 documentation. Disponível em: [https://docs.python.org/3.15/faq/general.html](https://docs.python.org/3.15/faq/general.html)
+- PEP 744 — *JIT Compilation*. Disponível em: [https://peps.python.org/pep-0744/](https://peps.python.org/pep-0744/)
+- PEP 3131 — *Supporting Non-ASCII Identifiers*. Disponível em: [https://peps.python.org/pep-3131/](https://peps.python.org/pep-3131/)
+
+### 9.4 Material complementar (artigos, tutoriais e páginas de apoio)
+
+**Sobre C**
+
+- WIKIPÉDIA. *B (linguagem de programação)*. Disponível em: [https://pt.wikipedia.org/wiki/B_(linguagem_de_programa%C3%A7%C3%A3o)](https://pt.wikipedia.org/wiki/B_(linguagem_de_programa%C3%A7%C3%A3o))
+- HES. *Dennis Ritchie: o pai da linguagem C e cocriador do sistema operativo Unix*. Blog hes, 6 maio 2025. Disponível em: [https://www.hes.pt/blog/digital/dennis-ritchie](https://www.hes.pt/blog/digital/dennis-ritchie)
+- UFPR. *Introdução à Programação em C* (material de aula, 2018-2, adaptado de aulas de Carlos Maziero). Disponível em: [https://www.inf.ufpr.br/hexsel/ci067/01_intro.html](https://www.inf.ufpr.br/hexsel/ci067/01_intro.html)
+- GONDRA, Matheus de. *Linguagem C moderna e suas versões*. DEV Community, 20 mar. [ano a confirmar]. Disponível em: [https://dev.to/matheusgondra/liguagem-c-moderna-e-suas-versoes-4k89](https://dev.to/matheusgondra/liguagem-c-moderna-e-suas-versoes-4k89)
+- MENTE BINÁRIA. *Identificadores* e *Tipos Primitivos*. In: Manual da Linguagem GNU C. Disponível em: [https://mentebinaria.gitbook.io/manual-da-linguagem-gnu-c/5.-sintaxe-lexical/identificadores](https://mentebinaria.gitbook.io/manual-da-linguagem-gnu-c/5.-sintaxe-lexical/identificadores) e [https://mentebinaria.gitbook.io/manual-da-linguagem-gnu-c/11.-tipos-primitivos](https://mentebinaria.gitbook.io/manual-da-linguagem-gnu-c/11.-tipos-primitivos)
+- LINGUAGEM C. *Funções e escopo de variáveis*. Disponível em: [https://linguagemc.com.br/funcoes-e-escopo-de-variaveis/](https://linguagemc.com.br/funcoes-e-escopo-de-variaveis/). Material complementar: o código do site usa recursos que não são do C89, como `//` e `conio.h`.
+- IBM. *Exemplos de escopo em C*. Disponível em: [https://www.ibm.com/docs/pt-br/i/7.5.0?topic=scope-examples-in-c](https://www.ibm.com/docs/pt-br/i/7.5.0?topic=scope-examples-in-c)
+- C PARA SERES HUMANOS. *Escopo e condicionais*. Disponível em: [https://plankiton.github.io/CParaSeresHumanos/7-escopo-e-condicionais.html](https://plankiton.github.io/CParaSeresHumanos/7-escopo-e-condicionais.html)
+- FERNANDES, Carlos. *Linguagem de Programação C – Aula 02*. Disponível em: [https://cecead.com/assuntos/disciplinas/linguagem-de-programacao-c-caruaru/linguagem-de-programacao-c-aula-02/](https://cecead.com/assuntos/disciplinas/linguagem-de-programacao-c-caruaru/linguagem-de-programacao-c-aula-02/)
+
+**Sobre Python**
+
+- SOUSA, Hytalo. *A História do Python*. DIO, 18 ago. 2023. Disponível em: [https://www.dio.me/articles/a-historia-do-python-JCO7UB](https://www.dio.me/articles/a-historia-do-python-JCO7UB)
+- GUILHERMELIMA. *Python: a origem do nome*. Alura, 5 abr. 2021 (atualizado em 14 jul. 2025). Disponível em: [https://ersolucoesweb.com.br/icones-da-tecnologia/pessoas/guido-van-rossum](https://ersolucoesweb.com.br/icones-da-tecnologia/pessoas/guido-van-rossum) [conferir autoria e endereço]
+- ARAUJO, Fernanda. *Paradigmas de Linguagens de Programação em Python: Introdução Geral (Part. 01)*. DIO, 14 maio 2025. Disponível em: [https://www.dio.me/articles/entendendo-paradigmas-de-linguagens-de-programacao-com-python-6a63cbf65126](https://www.dio.me/articles/entendendo-paradigmas-de-linguagens-de-programacao-com-python-6a63cbf65126)
+- SHICHINOE, Amanda. *Paradigmas de programação em Python*. Medium. Disponível em: [https://medium.com/@amandashichinoe/paradigmas-de-programa%C3%A7%C3%A3o-em-python-a2b9c137dcd0](https://medium.com/@amandashichinoe/paradigmas-de-programa%C3%A7%C3%A3o-em-python-a2b9c137dcd0)
+- SILVA, Juliana. *Identificadores em Python*. DIO, 22 set. 2022. Disponível em: [https://www.dio.me/articles/identificadores-em-python](https://www.dio.me/articles/identificadores-em-python)
+- DATACAMP. *Escopo das variáveis em Python e a regra LEGB explicada*. 11 set. 2025. Disponível em: [https://www.datacamp.com/pt/tutorial/scope-of-variables-python](https://www.datacamp.com/pt/tutorial/scope-of-variables-python)
+- BISNETO DEV. *Escopo de variáveis em Python*. Medium. Disponível em: [https://medium.com/@BisnetoDev/escopo-de-vari%C3%A1veis-em-python-8ba90bc99005](https://medium.com/@BisnetoDev/escopo-de-vari%C3%A1veis-em-python-8ba90bc99005)
+- CENDRON, Marcelo. *Linguagem Python, tutorial 05*. IFC Luzerna. Disponível em: [https://userdir.luzerna.ifc.edu.br/~marcelocendron/tutoriais/linguagem_python/05/02.php](https://userdir.luzerna.ifc.edu.br/~marcelocendron/tutoriais/linguagem_python/05/02.php)
+- DORMIN, Daniel. *Tipos primitivos em Python*. DEV Community, 11 fev. 2022. Disponível em: [https://dev.to/dormin/tipos-primitivos-em-python-10jg](https://dev.to/dormin/tipos-primitivos-em-python-10jg). Material introdutório complementar: o código de exemplo do texto usa `true` em minúsculas, que em Python é `True`.
+- DATACAMP. *Tutorial de estruturas de dados Python*. 16 jan. 2025. Disponível em: [https://www.datacamp.com/pt/tutorial/data-structures-python](https://www.datacamp.com/pt/tutorial/data-structures-python)
+
+**Sobre paradigmas (as duas linguagens)**
+
+- TEDESCO, Kennedy. *Linguagens e paradigmas de programação*. TreinaWeb. Disponível em: [https://www.treinaweb.com.br/blog/linguagens-e-paradigmas-de-programacao](https://www.treinaweb.com.br/blog/linguagens-e-paradigmas-de-programacao)
+
+### 9.5 Material da disciplina
+
+- Slides da disciplina Linguagens de Programação (UFV, *Campus* Florestal), usados nos tópicos 10 a 23: Strings; Ponteiros; Variáveis; Memória; Expressões; Comandos; Expressões × Comandos; Subprogramas; Parâmetros; Passagem de parâmetros; Funções e valores de retorno; Abstração; Tipos Abstratos de Dados e Encapsulamento; Encapsulamento.
+- Notas de aula da disciplina Linguagens de Programação (Introdução às Linguagens de Programação), usadas no tópico 4.
+
 ## 10. Uso de Inteligência Artificial
+
+O grupo utilizou ferramentas de IA generativa, o **ChatGPT** e o **Claude**, como apoio ao trabalho, para as seguintes finalidades:
+
+- **geração de exemplos de código**, que foram revisados e testados pelo grupo;
+- **compreensão inicial de conceitos**;
+- **busca inicial e organização de tópicos de pesquisa**, incluindo a busca de referências, que foram posteriormente conferidas pelo grupo;
+- **revisão da escrita**.
+
+A IA não foi tratada como fonte bibliográfica. Toda informação técnica obtida ou sugerida por ela foi verificada pelo grupo em fontes confiáveis, listadas na seção [9](#9-referências). Os exemplos de código foram compilados e executados no ambiente descrito na seção [4](#4-ambiente), e as saídas registradas nos documentos de cada tópico foram observadas nesse ambiente.
+
+O grupo permanece integralmente responsável por todo o conteúdo entregue.
