@@ -2,8 +2,8 @@
 
 ## Exemplos
 
-- [C89](./c89/)
-- [Python](./python/)
+- [C89](./c89.c)
+- [Python](./python.py)
 
 ## Comparação
 
