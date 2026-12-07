@@ -2,12 +2,12 @@
 
 ## Exemplos
 
-- [C89](./c89/c89.c)
-- [Python](./python/python.py)
+- [C89](../../c89/11-ponteiros/c89.c)
+- [Python](../../python/11-ponteiros/python.py)
 - [Comparação em C89](./comparacao-c89.c)
 - [Comparação em Python](./comparacao-python.py)
-- [Ponteiros do C89](./c89/ponteiros.md)
-- [Ponteiros do Python](./python/ponteiros.md)
+- [Ponteiros do C89](../../c89/11-ponteiros/ponteiros.md)
+- [Ponteiros do Python](../../python/11-ponteiros/ponteiros.md)
 
 ## Comparação
 

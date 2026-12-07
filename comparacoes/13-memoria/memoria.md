@@ -6,8 +6,8 @@
 - [Python](../../python/13-memoria/python.py)
 - [Comparação em C89](./comparacao-c89.c)
 - [Comparação em Python](./comparacao-python.py)
-- [README do C89](../../c89/13-memoria/README-c89.md)
-- [README do Python](../../python/13-memoria/README-python.md)
+- [Memória do C89](../../c89/13-memoria/memoria.md)
+- [Memória do Python](../../python/13-memoria/memoria.md)
 
 ## Comparação
 

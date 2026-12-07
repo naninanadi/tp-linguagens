@@ -2,12 +2,12 @@
 
 ## Exemplos
 
-- [C89](./c89/c89.c)
-- [Python](./python/python.py)
+- [C89](../../c89/12-variaveis/c89.c)
+- [Python](../../python/12-variaveis/python.py)
 - [Comparação em C89](./comparacao-c89.c)
 - [Comparação em Python](./comparacao-python.py)
-- [Variaveis do C89](./variaveis.md)
-- [Variaveis do Python](./variaveis.md)
+- [Variaveis do C89](../../c89/12-variaveis/variaveis.md)
+- [Variaveis do Python](../../python/12-variaveis/variaveis.md)
 
 ## Comparação
 

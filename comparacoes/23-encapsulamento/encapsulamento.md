@@ -1,5 +1,3 @@
-
-
 # 23. Encapsulamento
 
 ## Exemplos

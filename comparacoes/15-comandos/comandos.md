@@ -2,12 +2,12 @@
 
 ## Exemplos
 
-- [C89](./c89.c)
-- [Python](./python.py)
+- [C89](../../c89/15-comandos/c89.c)
+- [Python](../../python/15-comandos/python.py)
 - [Comparação em C89](./comparacao-c89.c)
 - [Comparação em Python](./comparacao-python.py)
-- [README do C89](./README-c89.md)
-- [README do Python](./README-python.md)
+- [Comandos do C89](../../c89/15-comandos/comandos.md)
+- [Comandos do Python](../../python/15-comandos/comandos.md)
 
 ## Comparação
 

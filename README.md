@@ -187,7 +187,7 @@ bash executar.sh
 
 ### Exemplos por linguagem (pastas `c89/` e `python/`)
 
-Os exemplos isolados de cada linguagem seguem a mesma regra, e o `.md` da pasta indica os arquivos e os comandos. Em alguns documentos o comando difere de propósito, para mostrar o efeito de uma opção do compilador. No `c89/04-propriedades-desejaveis/soma.c`, por exemplo, a compilação com `-pedantic` apenas emite avisos e gera um executável que imprime um valor sem relação com a soma, enquanto com `-pedantic-errors` os mesmos problemas viram erros e o executável não é gerado.
+Os exemplos isolados de cada linguagem seguem a mesma regra, e o `.md` da pasta indica os arquivos e os comandos. Em alguns documentos o comando difere de propósito, para mostrar o efeito de uma opção do compilador. Os `.md` dos tópicos 3 a 9 de `comparacoes/` e vários de `c89/` registram o comando com `-pedantic -Wall`, que apenas emite avisos; com `-pedantic-errors -Wall -Wextra`, as opções oficiais deste trabalho, esses exemplos também compilam sem avisos, com a exceção do `soma.c` descrita a seguir. No `c89/04-propriedades-desejaveis/soma.c`, por exemplo, a compilação com `-pedantic` apenas emite avisos e gera um executável que imprime um valor sem relação com a soma, enquanto com `-pedantic-errors` os mesmos problemas viram erros e o executável não é gerado.
 
 ## 6. Análise
 
@@ -204,17 +204,17 @@ A análise de cada um dos 29 tópicos obrigatórios está em `comparacoes/`, com
 | 7 | Tipos primitivos | [Comparação](comparacoes/07-tipos-primitivos/tipos-primitivos.md) | [C89](c89/07-tipos-primitivos/) | [Python](python/07-tipos-primitivos/) |
 | 8 | Representação dos tipos | [Comparação](comparacoes/08-representacao-tipos/representacao-tipos.md) | [C89](c89/08-representacao-tipos/) | [Python](python/08-representacao-tipos/) |
 | 9 | Tipos compostos | [Comparação](comparacoes/09-tipos-compostos/tipos-compostos.md) | [C89](c89/09-tipos-compostos/) | [Python](python/09-tipos-compostos/) |
-| 10 | Strings | [Comparação](comparacoes/10-strings/README.md) | [C89](c89/10-strings/) | [Python](python/10-strings/) |
-| 11 | Ponteiros e referências | [Comparação](comparacoes/11-ponteiros/README.md) | [C89](c89/11-ponteiros/) | [Python](python/11-ponteiros/) |
-| 12 | Variáveis e constantes | [Comparação](comparacoes/12-variaveis/README.md) | [C89](c89/12-variaveis/) | [Python](python/12-variaveis/) |
-| 13 | Gerenciamento de memória | [Comparação](comparacoes/13-memoria/README.md) | [C89](c89/13-memoria/) | [Python](python/13-memoria/) |
-| 14 | Expressões | [Comparação](comparacoes/14-expressoes/README.md) | [C89](c89/14-expressoes/) | [Python](python/14-expressoes/) |
-| 15 | Comandos | [Comparação](comparacoes/15-comandos/README.md) | [C89](c89/15-comandos/) | [Python](python/15-comandos/) |
-| 16 | Expressões × comandos | [Comparação](comparacoes/16-expressoes-x-comandos/README.md) | [C89](c89/16-expressoes-x-comandos/) | [Python](python/16-expressoes-x-comandos/) |
-| 17 | Subprogramas | [Comparação](comparacoes/17-subprogramas/README.md) | [C89](c89/17-subprogramas/) | [Python](python/17-subprogramas/) |
-| 18 | Parâmetros | [Comparação](comparacoes/18-parametros/README.md) | [C89](c89/18-parametros/) | [Python](python/18-parametros/) |
-| 19 | Passagem de parâmetros | [Comparação](comparacoes/19-passagem-parametros/README.md) | [C89](c89/19-passagem-parametros/) | [Python](python/19-passagem-parametros/) |
-| 20 | Funções como valores | [Comparação](comparacoes/20-funcoes-valores/README.md) | [C89](c89/20-funcoes-valores/) | [Python](python/20-funcoes-valores/) |
+| 10 | Strings | [Comparação](comparacoes/10-strings/strings.md) | [C89](c89/10-strings/) | [Python](python/10-strings/) |
+| 11 | Ponteiros e referências | [Comparação](comparacoes/11-ponteiros/ponteiros.md) | [C89](c89/11-ponteiros/) | [Python](python/11-ponteiros/) |
+| 12 | Variáveis e constantes | [Comparação](comparacoes/12-variaveis/comparacao.md) | [C89](c89/12-variaveis/) | [Python](python/12-variaveis/) |
+| 13 | Gerenciamento de memória | [Comparação](comparacoes/13-memoria/memoria.md) | [C89](c89/13-memoria/) | [Python](python/13-memoria/) |
+| 14 | Expressões | [Comparação](comparacoes/14-expressoes/expressoes.md) | [C89](c89/14-expressoes/) | [Python](python/14-expressoes/) |
+| 15 | Comandos | [Comparação](comparacoes/15-comandos/comandos.md) | [C89](c89/15-comandos/) | [Python](python/15-comandos/) |
+| 16 | Expressões × comandos | [Comparação](comparacoes/16-expressoes-x-comandos/expressoes-x-comandos.md) | [C89](c89/16-expressoes-x-comandos/) | [Python](python/16-expressoes-x-comandos/) |
+| 17 | Subprogramas | [Comparação](comparacoes/17-subprogramas/subprogramas.md) | [C89](c89/17-subprogramas/) | [Python](python/17-subprogramas/) |
+| 18 | Parâmetros | [Comparação](comparacoes/18-parametros/parametros.md) | [C89](c89/18-parametros/) | [Python](python/18-parametros/) |
+| 19 | Passagem de parâmetros | [Comparação](comparacoes/19-passagem-parametros/passagem-parametros.md) | [C89](c89/19-passagem-parametros/) | [Python](python/19-passagem-parametros/) |
+| 20 | Funções como valores | [Comparação](comparacoes/20-funcoes-valores/funcoes-valores.md) | [C89](c89/20-funcoes-valores/) | [Python](python/20-funcoes-valores/) |
 | 21 | Abstração | [Comparação](comparacoes/21-abstracao/abstracao.md) | [C89](c89/21-abstracao/) | [Python](python/21-abstracao/) |
 | 22 | TADs | [Comparação](comparacoes/22-TADs/TADs.md) | [C89](c89/22-TADs/) | [Python](python/22-TADs/) |
 | 23 | Encapsulamento | [Comparação](comparacoes/23-encapsulamento/encapsulamento.md) | [C89](c89/23-encapsulamento/) | [Python](python/23-encapsulamento/) |

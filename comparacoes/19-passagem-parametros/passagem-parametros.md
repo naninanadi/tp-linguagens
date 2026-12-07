@@ -2,12 +2,12 @@
 
 ## Exemplos
 
-- [C89](./c89.c)
-- [Python](./python.py)
+- [C89](../../c89/19-passagem-parametros/c89.c)
+- [Python](../../python/19-passagem-parametros/python.py)
 - [Comparação em C89](./comparacao-c89.c)
 - [Comparação em Python](./comparacao-python.py)
-- [README do C89](./README-c89.md)
-- [README do Python](./README-python.md)
+- [Passagem de parâmetros do C89](../../c89/19-passagem-parametros/passagem-parametros.md)
+- [Passagem de parâmetros do Python](../../python/19-passagem-parametros/passagem-parametros.md)
 
 ## Comparação
 

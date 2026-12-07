@@ -6,8 +6,8 @@
 - [Python](../../python/17-subprogramas/python.py)
 - [Comparação em C89](./comparacao-c89.c)
 - [Comparação em Python](./comparacao-python.py)
-- [README do C89](../../c89/17-subprogramas/README-c89.md)
-- [README do Python](../../python/17-subprogramas/README-python.md)
+- [README do C89](../../c89/17-subprogramas/subprogramas.md)
+- [README do Python](../../python/17-subprogramas/subprogramas.md)
 
 ## Comparação
 
