@@ -114,7 +114,6 @@ Os exemplos foram escritos, compilados e executados com as ferramentas abaixo. A
 - Os scripts dos tópicos 3 e 4 usam `bash`.
 - O tópico 4 também usa o AddressSanitizer (`-fsanitize=address`), que acompanha o GCC, para detectar o acesso fora dos limites em C.
 - Alguns resultados dependem da implementação e da máquina: tamanho dos tipos inteiros em C (tópicos 7, 8 e 9) e tempos de execução (tópicos 3 e 4). Esses pontos estão sinalizados nos respectivos documentos.
-- No Windows, alguns exemplos também foram compilados com o `c89.bat`, usando o MinGW.org GCC 6.3.0 no PowerShell.
 
 ## 5. Execução
 
