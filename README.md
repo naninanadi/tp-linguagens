@@ -316,7 +316,7 @@ Esta lista reúne, sem repetições, as fontes citadas nos documentos de cada t�
 - FREE SOFTWARE FOUNDATION. *Options Controlling the Kind of Output*. In: Using the GNU Compiler Collection (GCC). Disponível em: [https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html)
 - FREE SOFTWARE FOUNDATION. *Invoking GCC*. In: Using the GNU Compiler Collection (GCC). Disponível em: [https://gcc.gnu.org/onlinedocs/gcc/Invoking-GCC.html](https://gcc.gnu.org/onlinedocs/gcc/Invoking-GCC.html)
 - FREE SOFTWARE FOUNDATION. *Options to Request or Suppress Warnings*. In: Using the GNU Compiler Collection (GCC). Disponível em: [https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html](https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html)
-- FREE SOFTWARE FOUNDATION. *Integers*. In: Using the GNU Compiler Collection (GCC), Implementation-defined behavior. Disponível em: [https://gcc.gnu.org/onlinedocs/gcc/Integers-implementation.html](https://gcc.gnu.org/onlinedocs/gcc/Integers-implementation.html) [conferir]
+- FREE SOFTWARE FOUNDATION. *Integers*. In: Using the GNU Compiler Collection (GCC), Implementation-defined behavior. Disponível em: [https://gcc.gnu.org/onlinedocs/gcc/Integers-implementation.html](https://gcc.gnu.org/onlinedocs/gcc/Integers-implementation.html)
 - FREE SOFTWARE FOUNDATION. *The C Preprocessor*. Disponível em: [https://gcc.gnu.org/onlinedocs/cpp/](https://gcc.gnu.org/onlinedocs/cpp/)
 - GNU PROJECT. *GNU C Reference Manual*, incluindo as seções *Pointers to Functions* e *Void Pointers*. Disponível em: [https://www.gnu.org/software/c-intro-and-ref/manual/](https://www.gnu.org/software/c-intro-and-ref/manual/)
 - GNU PROJECT. *Error Reporting*. In: The GNU C Library Manual. Disponível em: [https://www.gnu.org/software/libc/manual/html_node/Checking-for-Errors.html](https://www.gnu.org/software/libc/manual/html_node/Checking-for-Errors.html)
@@ -339,7 +339,7 @@ Todas as páginas são de PYTHON SOFTWARE FOUNDATION, *Python 3 documentation*, 
 **The Python Tutorial**
 
 - *Defining Functions* e *More on Defining Functions*: [https://docs.python.org/3/tutorial/controlflow.html](https://docs.python.org/3/tutorial/controlflow.html)
-- *Data Structures*: [https://docs.python.org/3/tutorial/datastructures.html](https://docs.python.org/3/tutorial/datastructures.html) [conferir]
+- *Data Structures*: [https://docs.python.org/3/tutorial/datastructures.html](https://docs.python.org/3/tutorial/datastructures.html) 
 - *Classes* (incluindo *Inheritance* e *Private Variables*): [https://docs.python.org/3/tutorial/classes.html](https://docs.python.org/3/tutorial/classes.html)
 - *Modules*: [https://docs.python.org/3/tutorial/modules.html](https://docs.python.org/3/tutorial/modules.html)
 - *Errors and Exceptions*: [https://docs.python.org/3/tutorial/errors.html](https://docs.python.org/3/tutorial/errors.html)
@@ -379,7 +379,7 @@ Todas as páginas são de PYTHON SOFTWARE FOUNDATION, *Python 3 documentation*, 
 **Sobre Python**
 
 - SOUSA, Hytalo. *A História do Python*. DIO, 18 ago. 2023. Disponível em: [https://www.dio.me/articles/a-historia-do-python-JCO7UB](https://www.dio.me/articles/a-historia-do-python-JCO7UB)
-- GUILHERMELIMA. *Python: a origem do nome*. Alura, 5 abr. 2021 (atualizado em 14 jul. 2025). Disponível em: [https://ersolucoesweb.com.br/icones-da-tecnologia/pessoas/guido-van-rossum](https://ersolucoesweb.com.br/icones-da-tecnologia/pessoas/guido-van-rossum) [conferir autoria e endereço]
+- GUILHERMELIMA. *Python: a origem do nome*. Alura, 5 abr. 2021 (atualizado em 14 jul. 2025). Disponível em: [https://ersolucoesweb.com.br/icones-da-tecnologia/pessoas/guido-van-rossum](https://ersolucoesweb.com.br/icones-da-tecnologia/pessoas/guido-van-rossum)
 - ARAUJO, Fernanda. *Paradigmas de Linguagens de Programação em Python: Introdução Geral (Part. 01)*. DIO, 14 maio 2025. Disponível em: [https://www.dio.me/articles/entendendo-paradigmas-de-linguagens-de-programacao-com-python-6a63cbf65126](https://www.dio.me/articles/entendendo-paradigmas-de-linguagens-de-programacao-com-python-6a63cbf65126)
 - SHICHINOE, Amanda. *Paradigmas de programação em Python*. Medium. Disponível em: [https://medium.com/@amandashichinoe/paradigmas-de-programa%C3%A7%C3%A3o-em-python-a2b9c137dcd0](https://medium.com/@amandashichinoe/paradigmas-de-programa%C3%A7%C3%A3o-em-python-a2b9c137dcd0)
 - SILVA, Juliana. *Identificadores em Python*. DIO, 22 set. 2022. Disponível em: [https://www.dio.me/articles/identificadores-em-python](https://www.dio.me/articles/identificadores-em-python)
