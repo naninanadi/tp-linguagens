@@ -1,5 +1,3 @@
-
-
 # 22. Tipos Abstratos de Dados (TADs)
 
 ## Exemplos

@@ -1,4 +1,4 @@
-# Propriedades desejáveis: Python
+# Propriedades desejáveis
 
 ## Exemplo
 

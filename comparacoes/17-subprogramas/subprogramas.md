@@ -2,18 +2,18 @@
 
 ## Exemplos
 
-- [C89](./c89.c)
-- [Python](./python.py)
+- [C89](../../c89/17-subprogramas/c89.c)
+- [Python](../../python/17-subprogramas/python.py)
 - [Comparação em C89](./comparacao-c89.c)
 - [Comparação em Python](./comparacao-python.py)
-- [README do C89](./README-c89.md)
-- [README do Python](./README-python.md)
+- [README do C89](../../c89/17-subprogramas/subprogramas.md)
+- [README do Python](../../python/17-subprogramas/subprogramas.md)
 
 ## Comparação
 
 As duas linguagens permitem agrupar instruções em subprogramas reutilizáveis, com parâmetros, valor de retorno e recursão. Nenhuma das duas permite sobrecarga: não é possível ter duas funções com o mesmo nome e parâmetros diferentes.
 
-Em C89, funções são definidas apenas no nível do arquivo, não podem ser aninhadas e precisam ser declaradas (prototipadas) antes do uso. Funções não são valores: só é possível manipulá-las por meio de ponteiros para função, e não existem fechamentos (o valor "capturado" precisa ser passado explicitamente). Em Python, funções são objetos comuns, podem ser guardadas em variáveis, passadas como argumento, devolvidas por outras funções e definidas dentro de funções, capturando as variáveis do contexto (fechamentos).
+Em C89, funções são definidas apenas no nível do arquivo, não podem ser aninhadas e, para que o compilador verifique os argumentos, devem ser declaradas com protótipo antes do uso. O C89 ainda aceita chamar uma função não declarada (declaração implícita, com retorno `int`), mas isso desliga a verificação dos argumentos, e o C99 passou a proibir essa prática. Funções não são valores: só é possível manipulá-las por meio de ponteiros para função, e não existem fechamentos (o valor "capturado" precisa ser passado explicitamente). Em Python, funções são objetos comuns, podem ser guardadas em variáveis, passadas como argumento, devolvidas por outras funções e definidas dentro de funções, capturando as variáveis do contexto (fechamentos).
 
 ## Decisões de projeto
 
@@ -35,7 +35,7 @@ Python trata funções como objetos de primeira classe. Isso permite estilos de 
   - Ponteiros para função permitem passar comportamento (como em callbacks).
 - Desvantagens:
   - Não há funções aninhadas nem fechamentos.
-  - É preciso escrever protótipos para usar funções antes da definição.
+  - É preciso escrever protótipos para que as chamadas feitas antes da definição sejam verificadas; sem eles, o C89 aceita a chamada, mas sem verificação de tipos.
   - A sintaxe de ponteiros para função é difícil de ler.
 
 **Python:**

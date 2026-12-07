@@ -1,4 +1,4 @@
-# Contexto histórico: Python
+# Contexto histórico
 
 ## Origem
 

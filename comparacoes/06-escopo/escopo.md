@@ -45,4 +45,4 @@ fora: z = 10
 
 ## Referências
 
-- Referências de cada linguagem nos documentos `escopo.md` de `linguagem-historica/` e `linguagem-contemporanea/`.
+- Referências de cada linguagem nos documentos `escopo.md` de [`c89/06-escopo/`](../../c89/06-escopo/escopo.md) e de [`python/06-escopo/`](../../python/06-escopo/escopo.md).

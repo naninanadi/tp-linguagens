@@ -1,4 +1,4 @@
-# Propriedades desejáveis: C89
+# Propriedades desejáveis
 
 ## Exemplo
 
@@ -9,6 +9,7 @@ O exemplo usa o arquivo `soma.c`, com uma função `soma` de dois inteiros chama
     gcc -std=c89 -pedantic-errors -Wall soma.c -o soma_erro
 
 Resultado observado: a compilação com `-Wall` emite dois avisos (`makes integer from pointer without a cast`), mas gera o executável. Ele imprime `30` e, na segunda chamada, um número sem relação com a soma, que muda entre execuções. Com `-pedantic-errors`, os mesmos problemas passam a ser erros e o executável não é gerado. 
+
 ## Funcionamento
 
 **Confiabilidade.** O C89 tem tipos estáticos, e o compilador compara o tipo dos argumentos com o dos parâmetros antes da execução. O erro é detectado antes de o programa rodar, o que é uma vantagem. Porém, no GCC 13.3.0 o programa só deixou de ser gerado com `-pedantic-errors`; com as opções comuns, o erro é apenas um aviso e o programa executa com um valor sem sentido.

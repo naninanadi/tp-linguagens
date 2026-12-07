@@ -2,12 +2,12 @@
 
 ## Exemplos
 
-- [C89](./c89.c)
-- [Python](./python.py)
+- [C89](../../c89/20-funcoes-valores/c89.c)
+- [Python](../../python/20-funcoes-valores/python.py)
 - [Comparação em C89](./comparacao-c89.c)
 - [Comparação em Python](./comparacao-python.py)
-- [README do C89](./README-c89.md)
-- [README do Python](./README-python.md)
+- [Funções e valores de retorno do C89](../../c89/20-funcoes-valores/funcoes-valores.md)
+- [Funções e valores de retorno do Python](../../python/20-funcoes-valores/funcoes-valores.md)
 
 ## Comparação
 

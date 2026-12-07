@@ -1,4 +1,4 @@
-# Tipos compostos — Python
+# Tipos compostos 
 
 ## Mecanismos oferecidos
 

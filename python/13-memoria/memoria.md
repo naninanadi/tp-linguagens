@@ -14,7 +14,7 @@ Quando dois objetos se referenciam (um ciclo), seus contadores nunca chegam a ze
 
 ## Decisões da linguagem
 
-Python gerencia a memória automaticamente, combinando contagem de referências com coleta de ciclos. O programador não aloca nem libera memória manualmente, o que evita vazamentos e acessos inválidos comuns em C.
+O CPython (a implementação analisada) gerencia a memória automaticamente, combinando contagem de referências com coleta de ciclos. Esse é um comportamento da implementação, e outras, como PyPy e Jython, usam estratégias diferentes. O programador não aloca nem libera memória manualmente, o que evita vazamentos e acessos inválidos comuns em C.
 
 Em contrapartida, a liberação de objetos em ciclos é menos previsível, e há custo de processamento para manter os contadores e executar o coletor.
 

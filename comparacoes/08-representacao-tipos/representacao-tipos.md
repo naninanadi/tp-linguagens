@@ -44,4 +44,4 @@ to_bytes(4) = fb ff ff ff
 
 ## Referências
 
-- Referências de cada linguagem nos documentos `representacao.md` de `c89` e `python`.
+- Referências de cada linguagem nos documentos `representacao-tipos.md` de [`c89/08-representacao-tipos/`](../../c89/08-representacao-tipos/representacao-tipos.md) e de [`python/08-representacao-tipos/`](../../python/08-representacao-tipos/representacao-tipos.md).

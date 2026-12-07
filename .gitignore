@@ -1,0 +1,22 @@
+# Executáveis sem extensão gerados dentro das pastas de tópicos
+# (nessas pastas, todo arquivo-fonte ou documento tem extensão: .c .h .py .md .sh)
+c89/*/*
+!c89/*/*.*
+python/*/*
+!python/*/*.*
+comparacoes/*/*
+!comparacoes/*/*.*
+
+# Arquivos gerados pela compilação (valem em qualquer pasta)
+*.exe
+*.o
+*.obj
+*.out
+
+# Python
+__pycache__/
+*.pyc
+
+# Pastas bin/: mantém a pasta no repositório, ignora o que for gerado
+**/bin/*
+!**/bin/.gitkeep

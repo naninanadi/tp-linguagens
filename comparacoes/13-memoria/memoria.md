@@ -2,18 +2,18 @@
 
 ## Exemplos
 
-- [C89](./c89.c)
-- [Python](./python.py)
+- [C89](../../c89/13-memoria/c89.c)
+- [Python](../../python/13-memoria/python.py)
 - [Comparação em C89](./comparacao-c89.c)
 - [Comparação em Python](./comparacao-python.py)
-- [README do C89](./README-c89.md)
-- [README do Python](./README-python.md)
+- [Memória do C89](../../c89/13-memoria/memoria.md)
+- [Memória do Python](../../python/13-memoria/memoria.md)
 
 ## Comparação
 
 Em C89, o programador gerencia a memória dinâmica manualmente: aloca com `malloc`, `calloc` e `realloc` e libera com `free`. Variáveis locais ficam na pilha e variáveis globais na área estática, e cada uma tem seu tempo de vida definido pela linguagem.
 
-Em Python, a memória é gerenciada automaticamente. Todo objeto é criado no heap, e a linguagem libera o objeto quando ele deixa de ser referenciado, usando contagem de referências e um coletor de lixo para ciclos.
+Em Python (no CPython, a implementação analisada), a memória é gerenciada automaticamente. Todo objeto é criado no heap, e o interpretador libera o objeto quando ele deixa de ser referenciado, usando contagem de referências e um coletor de lixo para ciclos. Esse mecanismo é da implementação: a linguagem não o exige, e outras implementações, como PyPy e Jython, adotam estratégias diferentes.
 
 A principal diferença é quem decide quando a memória é liberada: em C89, o programador chama `free`; em Python, o interpretador libera sozinho (`del` apenas remove um nome).
 
@@ -25,7 +25,7 @@ C89 não possui coleta de lixo nem verificação de uso da memória. A linguagem
 
 **Python:**
 
-Python oferece gerenciamento automático de memória. A contagem de referências libera objetos assim que ficam sem uso, e o coletor de ciclos trata os casos em que objetos se referenciam. A decisão elimina vazamentos e usos inválidos comuns em C, ao custo de processamento extra.
+O CPython oferece gerenciamento automático de memória. A contagem de referências libera objetos assim que ficam sem uso, e o coletor de ciclos trata os casos em que objetos se referenciam. A decisão elimina vazamentos e usos inválidos comuns em C, ao custo de processamento extra.
 
 ## Vantagens e desvantagens
 
